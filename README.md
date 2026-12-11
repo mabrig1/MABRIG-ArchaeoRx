@@ -47,3 +47,7 @@ See [source catalogue and methods](research/LITERATURE_V25.md). Search `/api/lit
 
 ## V2.6 paleoenvironmental proxy laboratory
 See [Lake Tilla audit](research/PALEO_V26.md) and `/api/paleoenvironment`. Authentic pollen counts analyzed; climate grid reconstruction remains pending.
+
+
+## V2.7 Bayesian chronology pilot
+See [calibration methods](research/CHRONOLOGY_V27.md) and `/api/bayesian-chronology`. Conditional single-date calibrations of 294 charcoal determinations under two curve scenarios; no new fossil discovery or stratigraphic sequence model.

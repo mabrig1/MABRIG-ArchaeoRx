@@ -1,0 +1,267 @@
+{
+  "version": "2.7",
+  "retrieved_date": "2026-12-11",
+  "dataset_sha256": "5c92b7ae96959bc2924409cf66a8919aac955a4abac5545fad26f3fb209eca0c",
+  "dataset_url": "https://www.p3k14c.org/data/p3k14c_2022.06.csv",
+  "nigeria_rows": 456,
+  "charcoal_rows": 294,
+  "excluded_rows": 162,
+  "curves": {
+    "intcal20": {
+      "url": "https://www.intcal.org/curves/intcal20.14c",
+      "sha256": "974a66649f2ac8a53e6c99e256b019ac6982f999b12dcf7193162d4c1c09168e"
+    },
+    "shcal20": {
+      "url": "https://www.intcal.org/curves/shcal20.14c",
+      "sha256": "e214d987bc4dbddfbc91c0aca4573a71db22a17c93d8bc55fa609bb58ae39b0d"
+    }
+  },
+  "benchmark": {
+    "lab_id": "I-1753",
+    "age_bp": 11200,
+    "error_bp": 200,
+    "material": "charcoal associated with Iwo Eleru burial, not directly dated bone",
+    "source": "https://doi.org/10.1371/journal.pone.0024024",
+    "scenarios": {
+      "intcal20": {
+        "median_cal_bp": 13100,
+        "equal_tail_95_4": [
+          12769,
+          13464
+        ],
+        "hpd_95_4": [
+          {
+            "younger": 12756,
+            "older": 13443,
+            "mass": 0.954355
+          }
+        ],
+        "mass_older_than_11700": 0.99999995,
+        "mass_older_than_16300": 0,
+        "normalization": 1,
+        "edge_mass": 1.9523781900161084e-305,
+        "density_100yr": [
+          {
+            "cal_bp": 11950,
+            "mass": 0.00000478
+          },
+          {
+            "cal_bp": 12050,
+            "mass": 0.000018
+          },
+          {
+            "cal_bp": 12150,
+            "mass": 0.00004057
+          },
+          {
+            "cal_bp": 12250,
+            "mass": 0.00007785
+          },
+          {
+            "cal_bp": 12350,
+            "mass": 0.00005967
+          },
+          {
+            "cal_bp": 12450,
+            "mass": 0.00016995
+          },
+          {
+            "cal_bp": 12550,
+            "mass": 0.000698
+          },
+          {
+            "cal_bp": 12650,
+            "mass": 0.00259174
+          },
+          {
+            "cal_bp": 12750,
+            "mass": 0.04362622
+          },
+          {
+            "cal_bp": 12850,
+            "mass": 0.10624592
+          },
+          {
+            "cal_bp": 12950,
+            "mass": 0.16130507
+          },
+          {
+            "cal_bp": 13050,
+            "mass": 0.18390763
+          },
+          {
+            "cal_bp": 13150,
+            "mass": 0.20563631
+          },
+          {
+            "cal_bp": 13250,
+            "mass": 0.15823485
+          },
+          {
+            "cal_bp": 13350,
+            "mass": 0.08092111
+          },
+          {
+            "cal_bp": 13450,
+            "mass": 0.0429227
+          },
+          {
+            "cal_bp": 13550,
+            "mass": 0.01016316
+          },
+          {
+            "cal_bp": 13650,
+            "mass": 0.00185401
+          },
+          {
+            "cal_bp": 13750,
+            "mass": 0.00139416
+          },
+          {
+            "cal_bp": 13850,
+            "mass": 0.00005276
+          },
+          {
+            "cal_bp": 13950,
+            "mass": 0.00006093
+          },
+          {
+            "cal_bp": 14050,
+            "mass": 0.00001319
+          }
+        ]
+      },
+      "shcal20": {
+        "median_cal_bp": 13072,
+        "equal_tail_95_4": [
+          12756,
+          13439
+        ],
+        "hpd_95_4": [
+          {
+            "younger": 12743,
+            "older": 13421,
+            "mass": 0.954322
+          }
+        ],
+        "mass_older_than_11700": 0.99999986,
+        "mass_older_than_16300": 0,
+        "normalization": 1,
+        "edge_mass": 2.949334117e-315,
+        "density_100yr": [
+          {
+            "cal_bp": 11850,
+            "mass": 0.00000178
+          },
+          {
+            "cal_bp": 11950,
+            "mass": 0.00001131
+          },
+          {
+            "cal_bp": 12050,
+            "mass": 0.00003618
+          },
+          {
+            "cal_bp": 12150,
+            "mass": 0.00009106
+          },
+          {
+            "cal_bp": 12250,
+            "mass": 0.00015645
+          },
+          {
+            "cal_bp": 12350,
+            "mass": 0.00014243
+          },
+          {
+            "cal_bp": 12450,
+            "mass": 0.00037456
+          },
+          {
+            "cal_bp": 12550,
+            "mass": 0.00141936
+          },
+          {
+            "cal_bp": 12650,
+            "mass": 0.00519539
+          },
+          {
+            "cal_bp": 12750,
+            "mass": 0.05723931
+          },
+          {
+            "cal_bp": 12850,
+            "mass": 0.12212737
+          },
+          {
+            "cal_bp": 12950,
+            "mass": 0.17318012
+          },
+          {
+            "cal_bp": 13050,
+            "mass": 0.19819033
+          },
+          {
+            "cal_bp": 13150,
+            "mass": 0.19811531
+          },
+          {
+            "cal_bp": 13250,
+            "mass": 0.13969906
+          },
+          {
+            "cal_bp": 13350,
+            "mass": 0.06386942
+          },
+          {
+            "cal_bp": 13450,
+            "mass": 0.03145424
+          },
+          {
+            "cal_bp": 13550,
+            "mass": 0.00670754
+          },
+          {
+            "cal_bp": 13650,
+            "mass": 0.00110383
+          },
+          {
+            "cal_bp": 13750,
+            "mass": 0.00081911
+          },
+          {
+            "cal_bp": 13850,
+            "mass": 0.00002688
+          },
+          {
+            "cal_bp": 13950,
+            "mass": 0.0000317
+          },
+          {
+            "cal_bp": 14050,
+            "mass": 0.00000662
+          }
+        ]
+      }
+    }
+  },
+  "batch": {
+    "intcal20": {
+      "n": 294,
+      "median_of_sample_medians_cal_bp": 1477,
+      "oldest_sample_median_cal_bp": 13100,
+      "n_mass_older_than_11700_gt_0_5": 1
+    },
+    "shcal20": {
+      "n": 294,
+      "median_of_sample_medians_cal_bp": 1459.5,
+      "oldest_sample_median_cal_bp": 13072,
+      "n_mass_older_than_11700_gt_0_5": 1
+    }
+  },
+  "grid_check": {
+    "intcal20_median_1yr": 13100,
+    "intcal20_median_5yr": 13100
+  },
+  "warning": "Conditional on terrestrial atmospheric calibration, Gaussian independent measurement and curve uncertainty, uniform calendar-age prior, and zero reservoir/old-wood offset. SHCal20 is a sensitivity scenario, not a recommendation for Nigeria. No stratigraphic Bayesian sequence, independent package validation, direct fossil age inference, or occupation-count inference."
+}

@@ -1,0 +1,11 @@
+# V2.7 conditional single-date Bayesian calibration
+
+Input: pinned p3k14c 2022.06 source previously audited, SHA-256 5c92b7ae96959bc2924409cf66a8919aac955a4abac5545fad26f3fb209eca0c. 456 Nigerian country-labelled records, 294 material labels equal to charcoal after trimming/case folding; 162 excluded. No location coordinates redistributed. Curve source https://www.intcal.org/curves.html; IntCal20 Reimer et al. 2020 https://doi.org/10.1017/RDC.2020.41 and SHCal20 Hogg et al. 2020 https://doi.org/10.1017/RDC.2020.59. Curve checksums recorded in chronology-v27.json. SHCal20 is a sensitivity comparison, not a local calibration recommendation.
+
+## Reproduction
+Install numpy and pandas, retrieve the pinned source with research/audit_p3k.py, then run `python research/calibrate.py --input p3k14c_2022.06.csv`. Curves download if missing; checksum mismatches stop computation. Interpolate curve mean and standard deviation on a 1-year grid; use Gaussian likelihood with variance equal to measurement variance plus curve variance and a uniform prior over the curve calendar-age domain. Normalize and derive equal-tail 95.4% intervals and highest posterior density sets. The benchmark 1- and 5-year grid medians agree. No correction for old wood, reservoir offset or curve uncertainty correlation across samples. No joint sequence or stratigraphic priors; batch marginal calibrations not independent occupation counts. Benchmark I-1753 is charcoal near the burial; see Harvati et al. https://doi.org/10.1371/journal.pone.0024024. Do not fuse U-series results as a Gaussian age or compare uncalibrated ages with calendar ages.
+
+## Results
+IntCal20 median 13100 cal BP, 95.4% equal-tail 12769–13464. SHCal20 median 13072, interval 12756–13439. Both scenarios produce one charcoal determination with posterior mass >0.5 at ages >=11700 cal BP, not one unique occupation. No new fossil, site or earlier human confirmed. Independent comparison to OxCal or another established package is pending, as are regional curve suitability and expert sample-context review.
+
+The Worker serves precomputed aggregate results at /api/bayesian-chronology. Ten software tests passed in a remote sandbox; production deployment not verified.
