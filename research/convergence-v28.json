@@ -1,0 +1,294 @@
+{
+  "version": "2.8",
+  "method": "AECI pilot: categorical evidence matrix plus descriptive documentation coverage, not a weighted reliability index or probability.",
+  "domains": [
+    "chronology",
+    "morphology",
+    "literature",
+    "lithics",
+    "environment",
+    "geology"
+  ],
+  "sites": [
+    {
+      "site": "Iwo Eleru",
+      "claim_count": 6,
+      "evidence_groups": [
+        "IE-skeleton",
+        "IE-environment",
+        "IE-assemblage"
+      ],
+      "source_ids": [
+        "H2011",
+        "C2023",
+        "M2024",
+        "A2010"
+      ],
+      "domain_status": {
+        "chronology": "reported_numeric",
+        "morphology": "reported_only",
+        "literature": "catalogued",
+        "lithics": "reported_only",
+        "environment": "reported_only",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 5,
+      "total_domains": 6,
+      "coverage_percent": 83.33,
+      "disputed": false,
+      "fossil_reported": true,
+      "decision": "published_benchmark",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Recover primary dating context and raw homologous landmarks."
+    },
+    {
+      "site": "Mai Idon Toro",
+      "claim_count": 2,
+      "evidence_groups": [
+        "MIT-assemblage"
+      ],
+      "source_ids": [
+        "N2016",
+        "W2014"
+      ],
+      "domain_status": {
+        "chronology": "disputed",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "reported_only",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 2,
+      "total_domains": 6,
+      "coverage_percent": 33.33,
+      "disputed": true,
+      "fossil_reported": false,
+      "decision": "chronology_dispute",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Recover original stratigraphy and numerical dates; compare competing typologies."
+    },
+    {
+      "site": "Pingell",
+      "claim_count": 1,
+      "evidence_groups": [
+        "PING-assemblage"
+      ],
+      "source_ids": [
+        "N2016"
+      ],
+      "domain_status": {
+        "chronology": "disputed",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "reported_only",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 2,
+      "total_domains": 6,
+      "coverage_percent": 33.33,
+      "disputed": true,
+      "fossil_reported": false,
+      "decision": "chronology_dispute",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Recover original stratigraphy and numerical dates; compare competing typologies."
+    },
+    {
+      "site": "Nok",
+      "claim_count": 1,
+      "evidence_groups": [
+        "NOK-early"
+      ],
+      "source_ids": [
+        "N2016"
+      ],
+      "domain_status": {
+        "chronology": "disputed",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "reported_only",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 2,
+      "total_domains": 6,
+      "coverage_percent": 33.33,
+      "disputed": true,
+      "fossil_reported": false,
+      "decision": "chronology_dispute",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Recover original stratigraphy and numerical dates; compare competing typologies."
+    },
+    {
+      "site": "Ugwuele-Uturu",
+      "claim_count": 2,
+      "evidence_groups": [
+        "UGW-assemblage"
+      ],
+      "source_ids": [
+        "U2015"
+      ],
+      "domain_status": {
+        "chronology": "disputed",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "reported_only",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 2,
+      "total_domains": 6,
+      "coverage_percent": 33.33,
+      "disputed": true,
+      "fossil_reported": false,
+      "decision": "chronology_dispute",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Recover original stratigraphy and numerical dates; compare competing typologies."
+    },
+    {
+      "site": "Itaakpa",
+      "claim_count": 1,
+      "evidence_groups": [
+        "ITA-skeleton"
+      ],
+      "source_ids": [
+        "I2012"
+      ],
+      "domain_status": {
+        "chronology": "not_recovered",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "not_recovered",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 1,
+      "total_domains": 6,
+      "coverage_percent": 16.67,
+      "disputed": false,
+      "fossil_reported": true,
+      "decision": "recover_original_dates",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Retrieve original skeletal and dating reports."
+    },
+    {
+      "site": "Rop Rock Shelter",
+      "claim_count": 2,
+      "evidence_groups": [
+        "ROP-skeleton",
+        "ROP-documents"
+      ],
+      "source_ids": [
+        "I2012",
+        "R1971"
+      ],
+      "domain_status": {
+        "chronology": "not_recovered",
+        "morphology": "not_recovered",
+        "literature": "catalogued",
+        "lithics": "not_recovered",
+        "environment": "not_recovered",
+        "geology": "not_recovered"
+      },
+      "documented_domains": 1,
+      "total_domains": 6,
+      "coverage_percent": 16.67,
+      "disputed": false,
+      "fossil_reported": true,
+      "decision": "recover_original_dates",
+      "earlier_than_benchmark": "not_established",
+      "next_action": "Retrieve original skeletal and dating reports."
+    }
+  ],
+  "counts": {
+    "claims": 15,
+    "sources": 9,
+    "sites": 7,
+    "evidence_groups": 10,
+    "repeated_claims": 5,
+    "disputed_sites": 4,
+    "numeric_fossil_sites": 1,
+    "earlier_than_benchmark_established": 0
+  },
+  "shared_evidence": [
+    {
+      "group": "IE-skeleton",
+      "site": "Iwo Eleru",
+      "claims": [
+        "E01",
+        "E02",
+        "E05"
+      ],
+      "source_count": 2
+    },
+    {
+      "group": "IE-assemblage",
+      "site": "Iwo Eleru",
+      "claims": [
+        "E04",
+        "E06"
+      ],
+      "source_count": 2
+    },
+    {
+      "group": "MIT-assemblage",
+      "site": "Mai Idon Toro",
+      "claims": [
+        "E07",
+        "E14"
+      ],
+      "source_count": 2
+    },
+    {
+      "group": "UGW-assemblage",
+      "site": "Ugwuele-Uturu",
+      "claims": [
+        "E10",
+        "E11"
+      ],
+      "source_count": 1
+    }
+  ],
+  "dependency_edges": [
+    {
+      "from": "V2.7 calibration",
+      "to": "V2.4 p3k14c",
+      "relation": "derived_from_same_input",
+      "sha256": "5c92b7ae96959bc2924409cf66a8919aac955a4abac5545fad26f3fb209eca0c"
+    },
+    {
+      "from": "IntCal20 scenario",
+      "to": "I-1753",
+      "relation": "same_sample"
+    },
+    {
+      "from": "SHCal20 scenario",
+      "to": "I-1753",
+      "relation": "same_sample"
+    },
+    {
+      "from": "I-1753",
+      "to": "IE-skeleton",
+      "relation": "associated_charcoal_not_direct_fossil_age"
+    },
+    {
+      "from": "Lake Tilla model 34680",
+      "to": "Neotoma 49261",
+      "relation": "same_pollen_samples"
+    },
+    {
+      "from": "Lake Tilla model 34681",
+      "to": "Neotoma 49261",
+      "relation": "same_pollen_samples"
+    }
+  ],
+  "context": {
+    "radiocarbon_records": 456,
+    "calibrated_charcoal_records": 294,
+    "pollen_samples": 89,
+    "pollen_role": "regional environmental context only; not evidence of occupation at catalogue sites",
+    "calibration_role": "associated charcoal; not a second fossil or a direct fossil age"
+  },
+  "warning": "Documentation coverage reflects this incomplete catalogue and does not measure archaeological potential, evidence quality, age, likelihood, or discovery probability. Missing is not absence. Grouping is curated and may miss dependencies; all interpretations require expert validation."
+}

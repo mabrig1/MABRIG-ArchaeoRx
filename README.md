@@ -51,3 +51,7 @@ See [Lake Tilla audit](research/PALEO_V26.md) and `/api/paleoenvironment`. Authe
 
 ## V2.7 Bayesian chronology pilot
 See [calibration methods](research/CHRONOLOGY_V27.md) and `/api/bayesian-chronology`. Conditional single-date calibrations of 294 charcoal determinations under two curve scenarios; no new fossil discovery or stratigraphic sequence model.
+
+
+## V2.8 evidence convergence pilot
+See [AECI methods](research/CONVERGENCE_V28.md) and `/api/convergence`. Categorical evidence status and source dependencies, not discovery probabilities.
