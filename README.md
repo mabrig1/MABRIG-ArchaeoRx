@@ -43,3 +43,7 @@ The [empirical audit](research/EMPIRICAL_V24.md) profiles 456 Nigerian radiocarb
 
 ## V2.5 literature intelligence pilot
 See [source catalogue and methods](research/LITERATURE_V25.md). Search `/api/literature` and `/api/literature/audit`. Fifteen manually curated claims retain source links, access levels and disputed interpretations.
+
+
+## V2.6 paleoenvironmental proxy laboratory
+See [Lake Tilla audit](research/PALEO_V26.md) and `/api/paleoenvironment`. Authentic pollen counts analyzed; climate grid reconstruction remains pending.

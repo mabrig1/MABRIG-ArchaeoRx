@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import worker from "../worker.mjs";
 const get=p=>worker.fetch(new Request("https://example.org"+p));
 const post=(p,csv)=>worker.fetch(new Request("https://example.org"+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({csv})}));
-test("health and capability metadata",async()=>{assert.equal((await (await get("/api/health")).json()).version,"2.5");assert.equal((await (await get("/api/capabilities")).json()).external.length,3)});
+test("health and capability metadata",async()=>{assert.equal((await (await get("/api/health")).json()).version,"2.6");assert.equal((await (await get("/api/capabilities")).json()).external.length,3)});
 test("seed evidence preserved",async()=>{const d=await (await get("/api/evidence")).json();assert.equal(d.records.length,6);assert.equal(d.fossil_records.length,1)});
 test("research audit computes median and missing values",async()=>{const res=await post("/api/research-profile","c14age,c14std,lat\n100,20,7\n300,40,9\n,30,6");assert.equal(res.status,200);const d=await res.json();assert.equal(d.statistics[0].median,200);assert.equal(d.statistics[0].missing_or_invalid,1);assert.equal(d.statistics.length,2);assert.equal(d.sha256.length,64)});
 test("malformed CSV rejected",async()=>assert.equal((await post("/api/research-profile","a,b\n1")).status,400));
@@ -14,3 +14,5 @@ test("verified empirical audit",async()=>{const d=await (await get("/api/empiric
 
 test("literature catalogue and disputed interpretations",async()=>{const d=await (await get("/api/literature?q=Ugwuele")).json();assert.equal(d.claims.length,2);assert.ok(d.claims.every(x=>x.chronology==="disputed"));assert.equal(new Set(d.claims.map(x=>x.evidence_group)).size,1)});
 test("literature audit and evidence grouping",async()=>{const d=await (await get("/api/literature/audit")).json();assert.equal(d.claims,15);assert.equal(d.sources,9);assert.equal(d.sites,7);assert.equal(d.chronology_counts.reported_numeric,1)});
+
+test("pollen proxy audit and age model sensitivity",async()=>{const d=await (await get("/api/paleoenvironment")).json();assert.equal(d.samples,89);assert.equal(d.pollen_count_entries,2582);assert.equal(d.chronologies.length,2);for(const c of d.chronologies)assert.equal(c.periods.reduce((s,x)=>s+x.samples,0),89);assert.deepEqual(d.chronologies[0].periods,d.chronologies[1].periods);assert.equal(d.grass_decline_percentage_points,21.076)});

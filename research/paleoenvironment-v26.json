@@ -1,0 +1,93 @@
+{
+  "dataset_id": 49261,
+  "dataset_doi": "10.21233/KJ7A-M315",
+  "source_url": "https://api.neotomadb.org/v2.0/data/downloads/49261",
+  "sha256": "99dc927865561067d80ae8d0450aa39986421ca9fc598c5a5ae2817ecb55ad20",
+  "bytes": 654605,
+  "samples": 89,
+  "pollen_count_entries": 2582,
+  "distinct_taxon_ids": 145,
+  "count_min": 125,
+  "count_median": 832,
+  "count_max": 1905,
+  "default_chronology_id": 34680,
+  "chronologies": [
+    {
+      "chronology_id": 34680,
+      "min_cal_bp": 247.8519,
+      "max_cal_bp": 13063.98,
+      "periods": [
+        {
+          "period": "Late Holocene",
+          "samples": 42,
+          "median_poaceae_pct": 82.669,
+          "min_pct": 42.527,
+          "max_pct": 89.588
+        },
+        {
+          "period": "Middle Holocene",
+          "samples": 19,
+          "median_poaceae_pct": 65.951,
+          "min_pct": 58.237,
+          "max_pct": 77.237
+        },
+        {
+          "period": "Early Holocene",
+          "samples": 18,
+          "median_poaceae_pct": 61.753,
+          "min_pct": 52.666,
+          "max_pct": 72.822
+        },
+        {
+          "period": "Late Pleistocene",
+          "samples": 10,
+          "median_poaceae_pct": 82.829,
+          "min_pct": 67.2,
+          "max_pct": 92.431
+        }
+      ]
+    },
+    {
+      "chronology_id": 34681,
+      "min_cal_bp": 230.8333,
+      "max_cal_bp": 13087.68,
+      "periods": [
+        {
+          "period": "Late Holocene",
+          "samples": 42,
+          "median_poaceae_pct": 82.669,
+          "min_pct": 42.527,
+          "max_pct": 89.588
+        },
+        {
+          "period": "Middle Holocene",
+          "samples": 19,
+          "median_poaceae_pct": 65.951,
+          "min_pct": 58.237,
+          "max_pct": 77.237
+        },
+        {
+          "period": "Early Holocene",
+          "samples": 18,
+          "median_poaceae_pct": 61.753,
+          "min_pct": 52.666,
+          "max_pct": 72.822
+        },
+        {
+          "period": "Late Pleistocene",
+          "samples": 10,
+          "median_poaceae_pct": 82.829,
+          "min_pct": 67.2,
+          "max_pct": 92.431
+        }
+      ]
+    }
+  ],
+  "warning": "Poaceae percentage of qualifying vascular plant pollen counts, unweighted sample medians; pollen is a local proxy, not direct temperature, rainfall, forest cover or occupation. No new calibration or uncertainty propagation; alternate age-model comparison only.",
+  "retrieved_date": "2026-12-11",
+  "scope": "Aggregate vegetation proxy audit of one lake core; no raw records or coordinates redistributed.",
+  "reconstruction_status": "Beyer2020 file metadata retrieved, 1.53 GB NetCDF not downloaded. Iho Eleru supplementary CSV/ZIP URLs returned HTML instead of expected file formats. No numerical temperature or precipitation analysis performed.",
+  "pollen_source": "African Pollen Database / Neotoma, dataset 49261",
+  "source_publication": "https://www.sciencedirect.com/science/article/pii/S0033589402923562",
+  "grass_decline_percentage_points": 21.076
+}
