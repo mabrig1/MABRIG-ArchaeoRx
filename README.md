@@ -55,3 +55,7 @@ See [calibration methods](research/CHRONOLOGY_V27.md) and `/api/bayesian-chronol
 
 ## V2.8 evidence convergence pilot
 See [AECI methods](research/CONVERGENCE_V28.md) and `/api/convergence`. Categorical evidence status and source dependencies, not discovery probabilities.
+
+
+## V2.9 cross-language validation
+See [validation methods](research/VALIDATION_V29.md) and `/api/validation`. Same sources, separate code implementations; not independent investigator validation.

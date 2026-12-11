@@ -1,0 +1,20 @@
+✔ health and capability metadata (50.091827ms)
+✔ seed evidence preserved (16.749482ms)
+✔ research audit computes median and missing values (3.127365ms)
+✔ malformed CSV rejected (1.620114ms)
+✔ Python computation not misrepresented (1.071286ms)
+✔ verified empirical audit (0.593739ms)
+✔ literature catalogue and disputed interpretations (0.795533ms)
+✔ literature audit and evidence grouping (1.239347ms)
+✔ pollen proxy audit and age model sensitivity (1.651562ms)
+✔ radiocarbon calibration audit preserves evidence and model distinctions (0.883159ms)
+✔ convergence audit preserves uncertainty and lineage (0.789833ms)
+✔ cross-language validation audit (0.363876ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 169.51565
