@@ -7,3 +7,7 @@ Git integration: Settings > Builds > Connect repository, select this repository 
 Verify /api/health, /api/evidence, and the home page. The Cloudflare edition implements source-linked evidence and CSV chronology audit. GPA/PCA and spatial ML remain in the original Python application. No new archaeological discovery is claimed.
 
 Local validation: six seed records, one dated fossil, five undated records; malformed age, invalid schema, duplicate IDs, and quoted CSV handling checked. Production deployment not yet verified.
+
+## First connected build
+
+The existing Worker is connected to the main branch. This documentation-only commit triggers the first build. Verify the build result and production health endpoint before claiming deployment success.
