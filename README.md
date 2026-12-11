@@ -39,3 +39,7 @@ See [INTEGRATIONS.md](INTEGRATIONS.md) for pinned c14bazAAR, geomorph and PyLith
 
 ## V2.4 empirical data edition
 The [empirical audit](research/EMPIRICAL_V24.md) profiles 456 Nigerian radiocarbon determinations from the pinned p3k14c 2022.06 release. No new fossil discovery is claimed. See `/api/empirical-audit` after deployment.
+
+
+## V2.5 literature intelligence pilot
+See [source catalogue and methods](research/LITERATURE_V25.md). Search `/api/literature` and `/api/literature/audit`. Fifteen manually curated claims retain source links, access levels and disputed interpretations.

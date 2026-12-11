@@ -1,0 +1,16 @@
+✔ health and capability metadata (32.840078ms)
+✔ seed evidence preserved (18.206677ms)
+✔ research audit computes median and missing values (12.15253ms)
+✔ malformed CSV rejected (1.227909ms)
+✔ Python computation not misrepresented (1.329541ms)
+✔ verified empirical audit (1.235706ms)
+✔ literature catalogue and disputed interpretations (1.02844ms)
+✔ literature audit and evidence grouping (2.20086ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 141.817964

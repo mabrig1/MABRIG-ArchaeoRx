@@ -1,0 +1,262 @@
+{
+  "version": "2.5",
+  "retrieved_date": "2026-12-11",
+  "method": "Targeted web retrieval and manually curated paraphrases of accessible text; not systematic review or automated full-text extraction.",
+  "sources": [
+    {
+      "id": "H2011",
+      "year": 2011,
+      "title": "The Later Stone Age Calvaria from Iwo Eleru, Nigeria: Morphology and Chronology",
+      "url": "https://doi.org/10.1371/journal.pone.0024024",
+      "access": "full text",
+      "kind": "primary study"
+    },
+    {
+      "id": "C2023",
+      "year": 2023,
+      "title": "Human interactions with tropical environments over the last 14,000 years at Iho Eleru, Nigeria",
+      "url": "https://doi.org/10.1016/j.isci.2023.106153",
+      "access": "full text",
+      "kind": "primary study"
+    },
+    {
+      "id": "M2024",
+      "year": 2024,
+      "title": "Comparative 3D Shape Analysis of the Iwo Eleru Mandible, Nigeria",
+      "url": "https://doi.org/10.48738/2024.iss1.1052",
+      "access": "abstract",
+      "kind": "primary study"
+    },
+    {
+      "id": "A2010",
+      "year": 2010,
+      "title": "The archaeological context of the Iwo Eleru cranium from Nigeria and preliminary results of new morphometric studies",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/43429/",
+      "access": "repository abstract",
+      "kind": "collection reassessment"
+    },
+    {
+      "id": "N2016",
+      "year": 2016,
+      "title": "Nigeria's Archaeological Heritage",
+      "url": "https://doi.org/10.1177/2158244016651111",
+      "access": "indexed text excerpt",
+      "kind": "review"
+    },
+    {
+      "id": "U2015",
+      "year": 2015,
+      "title": "Ugwuele-Uturu: A Lithic Exploitation Site in South-East Nigeria",
+      "url": "https://doi.org/10.3213/2191-5784-10274",
+      "access": "abstract",
+      "kind": "collection reassessment"
+    },
+    {
+      "id": "I2012",
+      "year": 2012,
+      "title": "Itaakpa, a Late Stone Age site in southwestern Nigeria",
+      "url": "https://doi.org/10.1179/0093469012Z.00000000017",
+      "access": "indexed abstract",
+      "kind": "primary study"
+    },
+    {
+      "id": "W2014",
+      "year": 2014,
+      "title": "An archaeological search for the emergence of early humans in West Africa",
+      "url": "https://scielo.org.za/scielo.php?pid=S0259-94222014000100050&script=sci_arttext",
+      "access": "indexed text excerpt",
+      "kind": "review"
+    },
+    {
+      "id": "R1971",
+      "year": 1971,
+      "title": "Four papers on the Rop Rock Shelter, Nigeria",
+      "url": "https://www.si.edu/object/siris_sil_750909",
+      "access": "catalogue record",
+      "kind": "bibliographic lead"
+    }
+  ],
+  "claims": [
+    {
+      "id": "E01",
+      "site": "Iwo Eleru",
+      "type": "human_fossil",
+      "source_id": "H2011",
+      "locator": "Results and chronology",
+      "claim": "U-series results support terminal Pleistocene burial, with approximate age interpretations of 11.7–16.3 ka.",
+      "chronology": "reported_numeric",
+      "limitation": "Not a calibrated confidence interval; no first-human claim.",
+      "evidence_group": "IE-skeleton",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E02",
+      "site": "Iwo Eleru",
+      "type": "morphology",
+      "source_id": "H2011",
+      "locator": "Discussion",
+      "claim": "Cranial shape has similarities to earlier humans, but the chronological evidence indicates a younger burial.",
+      "chronology": "not_applicable",
+      "limitation": "Morphology does not independently establish age or genetic ancestry.",
+      "evidence_group": "IE-skeleton",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E03",
+      "site": "Iwo Eleru",
+      "type": "environment",
+      "source_id": "C2023",
+      "locator": "Abstract",
+      "claim": "Local forest habitat persisted during the studied occupation despite wider regional environmental changes.",
+      "chronology": "not_applicable",
+      "limitation": "Environmental reconstruction is not direct fossil dating.",
+      "evidence_group": "IE-environment",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E04",
+      "site": "Iwo Eleru",
+      "type": "lithic",
+      "source_id": "C2023",
+      "locator": "Introduction",
+      "claim": "Excavations recovered approximately half a million stone artifacts.",
+      "chronology": "undated_in_extract",
+      "limitation": "Artifact count is not the number of occupations; no separate age assigned.",
+      "evidence_group": "IE-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E05",
+      "site": "Iwo Eleru",
+      "type": "morphology",
+      "source_id": "M2024",
+      "locator": "Abstract",
+      "claim": "A comparative 3D mandibular study concerns the same previously documented skeleton.",
+      "chronology": "not_applicable",
+      "limitation": "Raw coordinates not recovered; not an independent fossil individual.",
+      "evidence_group": "IE-skeleton",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E06",
+      "site": "Iwo Eleru",
+      "type": "occupation_context",
+      "source_id": "A2010",
+      "locator": "Repository abstract",
+      "claim": "The reassessment reports no pre-Later Stone Age occupation at this excavated shelter.",
+      "chronology": "undated_in_extract",
+      "limitation": "Site-specific negative finding does not establish absence elsewhere in Nigeria.",
+      "evidence_group": "IE-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E07",
+      "site": "Mai Idon Toro",
+      "type": "lithic",
+      "source_id": "N2016",
+      "locator": "Stone tool discussion",
+      "claim": "Acheulean-type tools are reported; chronological attribution is disputed.",
+      "chronology": "disputed",
+      "limitation": "Original stratigraphy and numerical dating required.",
+      "evidence_group": "MIT-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E08",
+      "site": "Pingell",
+      "type": "lithic",
+      "source_id": "N2016",
+      "locator": "Stone tool discussion",
+      "claim": "Handaxe and related tool evidence is reported in the regional archaeological literature.",
+      "chronology": "disputed",
+      "limitation": "No numerical age or toolmaker species established in the inspected excerpt.",
+      "evidence_group": "PING-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E09",
+      "site": "Nok",
+      "type": "lithic",
+      "source_id": "N2016",
+      "locator": "Stone tool discussion",
+      "claim": "Early stone tool reports must be distinguished from the later Nok cultural chronology.",
+      "chronology": "disputed",
+      "limitation": "No numerical age assigned to the putative Acheulean assemblage.",
+      "evidence_group": "NOK-early",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E10",
+      "site": "Ugwuele-Uturu",
+      "type": "lithic",
+      "source_id": "U2015",
+      "locator": "Abstract: historical interpretation",
+      "claim": "Earlier excavator Anozie interpreted the industry as Acheulean.",
+      "chronology": "disputed",
+      "limitation": "Original excavation evidence not recovered for independent assessment.",
+      "evidence_group": "UGW-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E11",
+      "site": "Ugwuele-Uturu",
+      "type": "lithic",
+      "source_id": "U2015",
+      "locator": "Abstract: author interpretation",
+      "claim": "Allsworth-Jones instead argues for a likely Holocene axe-production site.",
+      "chronology": "disputed",
+      "limitation": "Alternative hypothesis, not an absolute age determination.",
+      "evidence_group": "UGW-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E12",
+      "site": "Itaakpa",
+      "type": "human_fossil",
+      "source_id": "I2012",
+      "locator": "Indexed abstract",
+      "claim": "Human upper and lower jaw remains were recovered with ceramic Later Stone Age material.",
+      "chronology": "undated_in_extract",
+      "limitation": "No direct fossil age extracted from inspected abstract.",
+      "evidence_group": "ITA-skeleton",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E13",
+      "site": "Rop Rock Shelter",
+      "type": "human_fossil",
+      "source_id": "I2012",
+      "locator": "Indexed abstract: comparative sites",
+      "claim": "Rop is identified as another Nigerian site with human remains in a Later Stone Age archaeological context.",
+      "chronology": "undated_in_extract",
+      "limitation": "Original excavation and dating report still required.",
+      "evidence_group": "ROP-skeleton",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E14",
+      "site": "Mai Idon Toro",
+      "type": "lithic",
+      "source_id": "W2014",
+      "locator": "Regional Acheulean discussion",
+      "claim": "Cleavers are described from the Jos Plateau assemblage.",
+      "chronology": "undated_in_extract",
+      "limitation": "Secondary review may reuse earlier observations; not an independent dated event.",
+      "evidence_group": "MIT-assemblage",
+      "review": "curator_screened_not_expert_validated"
+    },
+    {
+      "id": "E15",
+      "site": "Rop Rock Shelter",
+      "type": "bibliographic_lead",
+      "source_id": "R1971",
+      "locator": "Smithsonian catalogue",
+      "claim": "A collected set of excavation-related papers is catalogued.",
+      "chronology": "not_applicable",
+      "limitation": "Metadata only; paper contents have not been inspected.",
+      "evidence_group": "ROP-documents",
+      "review": "curator_screened_not_expert_validated"
+    }
+  ],
+  "warning": "Multiple claims may describe the same evidence. No numerical age assigned from typology; no sensitive coordinates; no first human discovery."
+}
