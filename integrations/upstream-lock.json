@@ -1,0 +1,26 @@
+[
+  {
+    "name": "c14bazAAR",
+    "repo": "ropensci/c14bazAAR",
+    "sha": "8e06055a8e4c915de476b789e068462c64e73763",
+    "license": "GPL-2 | upstream LICENSE",
+    "purpose": "Radiocarbon data acquisition",
+    "runtime": "R"
+  },
+  {
+    "name": "geomorph",
+    "repo": "geomorphR/geomorph",
+    "sha": "e6b9d3db3343c1dcdde031a86055f1cc65178fc9",
+    "license": "GPL >= 3",
+    "purpose": "Independent reference shape validation",
+    "runtime": "R >= 4.4"
+  },
+  {
+    "name": "PyLithics",
+    "repo": "alan-turing-institute/Palaeoanalytics",
+    "sha": "1067a37ad8bbcdb7bf374be10fdf8758006ec5ca",
+    "license": "GPL-3.0",
+    "purpose": "Digitized lithic drawing measurements",
+    "runtime": "Python >= 3.10"
+  }
+]

@@ -1,0 +1,10 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import worker from "../worker.mjs";
+const get=p=>worker.fetch(new Request("https://example.org"+p));
+const post=(p,csv)=>worker.fetch(new Request("https://example.org"+p,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({csv})}));
+test("health and capability metadata",async()=>{assert.equal((await (await get("/api/health")).json()).version,"2.3");assert.equal((await (await get("/api/capabilities")).json()).external.length,3)});
+test("seed evidence preserved",async()=>{const d=await (await get("/api/evidence")).json();assert.equal(d.records.length,6);assert.equal(d.fossil_records.length,1)});
+test("research audit computes median and missing values",async()=>{const res=await post("/api/research-profile","c14age,c14std,lat\n100,20,7\n300,40,9\n,30,6");assert.equal(res.status,200);const d=await res.json();assert.equal(d.statistics[0].median,200);assert.equal(d.statistics[0].missing_or_invalid,1);assert.equal(d.statistics.length,2);assert.equal(d.sha256.length,64)});
+test("malformed CSV rejected",async()=>assert.equal((await post("/api/research-profile","a,b\n1")).status,400));
+test("Python computation not misrepresented",async()=>assert.equal((await post("/api/morphometry","x")).status,501));

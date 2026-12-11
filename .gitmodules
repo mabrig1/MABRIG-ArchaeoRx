@@ -1,0 +1,11 @@
+[submodule "upstream/c14bazAAR"]
+	path = upstream/c14bazAAR
+	url = https://github.com/ropensci/c14bazAAR.git
+
+[submodule "upstream/geomorph"]
+	path = upstream/geomorph
+	url = https://github.com/geomorphR/geomorph.git
+
+[submodule "upstream/PyLithics"]
+	path = upstream/PyLithics
+	url = https://github.com/alan-turing-institute/Palaeoanalytics.git

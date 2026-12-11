@@ -31,3 +31,7 @@ Next release: raw data acquisition, document extraction with manual validation, 
 
 ## Cloudflare edition (v0.2)
 See [deployment instructions](CLOUDFLARE.md). The Worker provides the evidence registry and chronology audit; advanced computational modules continue to run in Python. The public deployment is separate from the local Python server.
+
+
+## Version 2.3 — research integration edition
+See [INTEGRATIONS.md](INTEGRATIONS.md) for pinned c14bazAAR, geomorph and PyLithics submodules and separate-process adapters. The Worker adds research CSV auditing and capability reporting. Clone recursively to obtain upstream repositories. No new empirical findings or external package runs are claimed.
