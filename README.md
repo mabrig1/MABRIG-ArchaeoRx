@@ -27,3 +27,7 @@ On macOS/Linux use `python3` in place of `py`. Python 3.10+ recommended. The app
 - Nigeria’s Archaeological Heritage (2016): https://doi.org/10.1177/2158244016651111 — reported Acheulean implements and disputed chronology.
 
 Next release: raw data acquisition, document extraction with manual validation, calibrated chronology, archaeological expert review, external morphometric replication in R, spatial sampling audit and independent benchmark. No new field sites should be publicly identified by precise coordinates; coordinate access should be managed with heritage authorities.
+
+
+## Cloudflare edition (v0.2)
+See [deployment instructions](CLOUDFLARE.md). The Worker provides the evidence registry and chronology audit; advanced computational modules continue to run in Python. The public deployment is separate from the local Python server.
