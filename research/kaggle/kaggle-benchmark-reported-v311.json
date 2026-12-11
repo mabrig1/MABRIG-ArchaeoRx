@@ -1,0 +1,129 @@
+{
+  "version": "3.1.1",
+  "recorded": "2026-12-11",
+  "source": "User-supplied Kaggle console output; aggregate metrics rounded as printed; raw outputs not retrieved or independently verified",
+  "notebook": "https://www.kaggle.com/code/mabrigkorie/mabrig-archaeorx-v3-0-climate-lab",
+  "recovery_commit": "ceb9225b301d52be26efa7104a31850205e0e627",
+  "extraction": {
+    "grid_cells": 304,
+    "common_cells": 304,
+    "weighted_coverage": 1,
+    "time_points": 72,
+    "months_per_time": 12,
+    "time_range_raw": [
+      -120000,
+      0
+    ],
+    "time_units": "years since present",
+    "temperature_units": "degrees Celsius (equal-month mean)",
+    "precipitation_units": "mm/year (sum of monthly totals)"
+  },
+  "evaluation": {
+    "folds": 3,
+    "horizon": 4,
+    "expected_predictions": 144,
+    "actual_prediction_rows_verified": false,
+    "model_training": "Ridge fit separately on each training prefix; pretrained foundation models zero-shot",
+    "scope": "Longest regular source time segment, modeled climate holdouts; not observed prehistoric climate; fold locations and raw predictions pending",
+    "device": "CUDA:0 requested for pretrained models; actual device execution not independently verified"
+  },
+  "models": [
+    {
+      "model": "amazon/chronos-3-mini",
+      "revision": "5cb6b99d5bc3d8c2817dd54045e683835aba4746",
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 43.980111,
+        "rmse": 53.432988,
+        "bias": 21.416829
+      },
+      "temperature": {
+        "mae": 0.454384,
+        "rmse": 0.524677,
+        "bias": 0.451518
+      }
+    },
+    {
+      "model": "amazon/chronos-3-small",
+      "revision": "807c03969daac1d7048aa2af2b7dadcee11d4747",
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 45.133553,
+        "rmse": 54.247952,
+        "bias": 21.257141
+      },
+      "temperature": {
+        "mae": 0.425304,
+        "rmse": 0.501456,
+        "bias": 0.425304
+      }
+    },
+    {
+      "model": "drift",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 83.506897,
+        "rmse": 108.152279,
+        "bias": 26.01346
+      },
+      "temperature": {
+        "mae": 0.207214,
+        "rmse": 0.260445,
+        "bias": 0.161999
+      }
+    },
+    {
+      "model": "google/timesfm-2.5-200m-pytorch",
+      "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 40.964532,
+        "rmse": 50.33326,
+        "bias": 35.504648
+      },
+      "temperature": {
+        "mae": 0.578917,
+        "rmse": 0.619503,
+        "bias": 0.578917
+      }
+    },
+    {
+      "model": "persistence",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 79.560689,
+        "rmse": 105.446871,
+        "bias": 28.83547
+      },
+      "temperature": {
+        "mae": 0.366726,
+        "rmse": 0.41853,
+        "bias": 0.366726
+      }
+    },
+    {
+      "model": "ridge_ar4",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "mae": 40.021231,
+        "rmse": 51.080103,
+        "bias": 9.666683
+      },
+      "temperature": {
+        "mae": 0.886063,
+        "rmse": 0.938599,
+        "bias": 0.886063
+      }
+    }
+  ],
+  "limitations": [
+    "Only 12 held-out values per model-variable as configured; no statistical significance or generalization claim",
+    "Training data overlap with foundation-model pretraining unknown",
+    "Modern boundary and cell-center approximation; equal-month temperature weighting",
+    "Independent proxy validation, raw prediction verification, alternative folds and grid-weight sensitivity outstanding",
+    "Positive reported biases; not evidence of human occupation or a new fossil"
+  ]
+}
