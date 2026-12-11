@@ -35,3 +35,7 @@ See [deployment instructions](CLOUDFLARE.md). The Worker provides the evidence r
 
 ## Version 2.3 — research integration edition
 See [INTEGRATIONS.md](INTEGRATIONS.md) for pinned c14bazAAR, geomorph and PyLithics submodules and separate-process adapters. The Worker adds research CSV auditing and capability reporting. Clone recursively to obtain upstream repositories. No new empirical findings or external package runs are claimed.
+
+
+## V2.4 empirical data edition
+The [empirical audit](research/EMPIRICAL_V24.md) profiles 456 Nigerian radiocarbon determinations from the pinned p3k14c 2022.06 release. No new fossil discovery is claimed. See `/api/empirical-audit` after deployment.

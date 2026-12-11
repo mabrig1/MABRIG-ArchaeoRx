@@ -1,0 +1,15 @@
+All 16 reproduced aggregate fields match
+✔ health and capability metadata (27.958263ms)
+✔ seed evidence preserved (8.379116ms)
+✔ research audit computes median and missing values (4.176592ms)
+✔ malformed CSV rejected (1.034688ms)
+✔ Python computation not misrepresented (0.920908ms)
+✔ verified empirical audit (0.550519ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 96.949612

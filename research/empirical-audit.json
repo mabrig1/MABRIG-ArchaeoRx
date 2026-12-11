@@ -1,0 +1,86 @@
+{
+  "dataset": "p3k14c 2022.06",
+  "source_url": "https://www.p3k14c.org/data/p3k14c_2022.06.csv",
+  "retrieval_date": "2026-12-11",
+  "sha256": "5c92b7ae96959bc2924409cf66a8919aac955a4abac5545fad26f3fb209eca0c",
+  "bytes": 25855422,
+  "global_rows": 173946,
+  "nigeria_rows": 456,
+  "valid_nonnegative_age_positive_error": 456,
+  "missing_lab_ids": 0,
+  "duplicate_lab_id_rows": 0,
+  "unique_nonmissing_site_ids": 97,
+  "min_age": 92,
+  "median_age": 2240.5,
+  "max_age": 11200,
+  "age_quantiles": {
+    "0.25": 978.75,
+    "0.75": 2584.25,
+    "0.95": 3695
+  },
+  "bins": {
+    "0–999": 117,
+    "1000–1999": 88,
+    "2000–4999": 235,
+    "5000–9999": 15,
+    "10000–14999": 1,
+    "15000–19999": 0,
+    "20000–49999": 0,
+    "50000+": 0
+  },
+  "source_counts": {
+    "Kay_WestAfrica": 456
+  },
+  "material_counts": {
+    "Charcoal": 292,
+    "Pennisetum": 74,
+    "Missing": 30,
+    "Canarium": 14,
+    "Seed fragment": 5,
+    "pearl millet": 4,
+    "Animal bone": 3,
+    "Pennisetu": 3,
+    "Fonio": 2,
+    "Sorghum seeds": 2,
+    "Cattle bone": 2,
+    "Pennisetum grain": 2,
+    "charcoal": 2,
+    "Charred seed": 2,
+    "Plant fragment": 2,
+    "Wood charcoal": 1,
+    "Charcoal à": 1,
+    "Charcoal embedded in potsherd pavement": 1,
+    "Pennisetum seeds": 1,
+    "Palm fruit": 1,
+    "Sorghum": 1,
+    "Human bone": 1,
+    "Wood dugout": 1,
+    "human bone": 1,
+    "Vitex": 1,
+    "Elais": 1,
+    "Detrital Charcoal/bruned clay": 1,
+    "Timber": 1,
+    "Charcoal/burned soil": 1,
+    "bone collagen from Bos long bone": 1,
+    "bone collagen from ovicaprid scapula fragment": 1,
+    "Bean seed": 1
+  },
+  "oldest_candidates": [
+    {
+      "LabID": "I-1753",
+      "Age": 11200,
+      "Error": 200,
+      "Material": "Charcoal",
+      "Source": "Kay_WestAfrica"
+    }
+  ],
+  "warning": "Conventional uncalibrated radiocarbon years BP; not fossil age or first human evidence. Rows are determinations, not unique occupations. Source associations and stratigraphy require independent review.",
+  "citation": "Bird et al. (2022), Scientific Data, https://doi.org/10.1038/s41597-022-01118-7",
+  "scope": "Pinned 2022.06 release, explicit country label only; no coordinates, site IDs or raw row redistribution.",
+  "oldest_context": {
+    "lab_id": "I-1753",
+    "source": "https://doi.org/10.1371/journal.pone.0024024",
+    "interpretation": "Associated charcoal, not directly dated human bone. Existing published evidence, not a new discovery."
+  },
+  "supplementary_status": "Iho Eleru 2023 supplementary archive retrieval timed out; not analyzed."
+}
