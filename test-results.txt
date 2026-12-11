@@ -1,0 +1,13 @@
+test_alignment (test_engine.TestEngine.test_alignment) ... ok
+test_chronology (test_engine.TestEngine.test_chronology) ... ok
+test_invalid_age (test_engine.TestEngine.test_invalid_age) ... ok
+test_morph (test_engine.TestEngine.test_morph) ... ok
+test_spatial (test_engine.TestEngine.test_spatial) ... ok
+test_spatial_reject (test_engine.TestEngine.test_spatial_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.651s
+
+OK
+
+HTTP endpoint checks: 4 passed. Browser UI test blocked by container Chromium administrator policy; visual and browser interaction checks remain unverified.

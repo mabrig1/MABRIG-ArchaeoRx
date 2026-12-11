@@ -1,0 +1,7 @@
+id,site,region,evidence_type,age_younger_bp,age_older_bp,dating_method,age_interpretation,source_url,source_locator,status
+IE2011,Iho Eleru,Southwestern Nigeria,human_fossil,11700,16300,U-series,Reported approximate minimum and older domain estimates; not a confidence interval,https://doi.org/10.1371/journal.pone.0024024,Results: U-series dating,source_checked
+IE2024,Iho Eleru,Southwestern Nigeria,human_fossil,,,Comparative 3D morphology,Same fossil assemblage; no independent age estimate entered,https://paleoanthropology.org/ojs/index.php/paleo/article/view/1052,Abstract,source_checked
+IE2023,Iho Eleru,Southwestern Nigeria,environment,,,Multiple environmental proxies,Contextual evidence; not a separate human fossil date,https://doi.org/10.1016/j.isci.2023.106153,Abstract and data availability,source_checked
+MIT2016,Mai Idon Toro,Central Nigeria,lithic,,,Typological attribution,Acheulean-type implements; chronology debated,https://doi.org/10.1177/2158244016651111,Archaeological heritage discussion,source_checked
+PIN2016,Pingell,Central Nigeria,lithic,,,Typological attribution,Acheulean-type implements; chronology debated,https://doi.org/10.1177/2158244016651111,Archaeological heritage discussion,source_checked
+NOK2016,Nok,Central Nigeria,lithic,,,Typological attribution,Reported stone implements; no numerical age assigned,https://doi.org/10.1177/2158244016651111,Archaeological heritage discussion,source_checked
