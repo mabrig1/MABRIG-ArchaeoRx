@@ -1,0 +1,7 @@
+# Spatial benchmark V3.3: reported results
+
+Recorded 2026-12-12 from user-supplied Kaggle console. Six models reported passed, 3,648 predictions per model-variable, 43,776 total. Raw prediction file, actual manifest and saved notebook version not independently inspected.
+
+Chronos-3 Small leads pooled grid-cell precipitation MAE (60.588877 mm/year) and RMSE (76.475006); Ridge has lowest absolute precipitation bias (10.292260). Drift leads temperature MAE (0.238761 °C), RMSE (0.289968) and absolute bias (0.161863). National-average precipitation MAE winner was Ridge; this is a change in ranking across evaluation definitions, not evidence that spatial aggregation alone caused it. Verify Chronos cross-series context behavior, matched weighted aggregation and rolling holdout sensitivity. Treat space/time dependent errors as such; no significance claim. All six reported model statuses passed.
+
+Next: preserve full output files using a successful notebook version or private dataset, verify prediction keys and metrics, reconcile weights and national aggregates, produce per-cell win maps and spatial/temporal block sensitivity. Do not infer observed prehistoric climate or archaeological occupation from modeled climate holdouts.

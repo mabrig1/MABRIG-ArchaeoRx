@@ -1,0 +1,122 @@
+{
+  "version": "3.3",
+  "recorded": "2026-12-12",
+  "source": "User-supplied Kaggle console output; rounded aggregates, not independently retrieved prediction files",
+  "code_commit": "80e1c33fc7f1319aa0326a534b2482294c7559c0",
+  "dataset": "mabrigkorie/mabrig-archaeorx-nigeria-climate-v3-3",
+  "grid_cells": 304,
+  "n_per_model_variable": 3648,
+  "reported_predictions": 43776,
+  "models": [
+    {
+      "model": "amazon/chronos-3-mini",
+      "revision": "5cb6b99d5bc3d8c2817dd54045e683835aba4746",
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 66.321534,
+        "rmse": 83.787832,
+        "bias": 31.245508
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.489026,
+        "rmse": 0.579529,
+        "bias": 0.480933
+      }
+    },
+    {
+      "model": "amazon/chronos-3-small",
+      "revision": "807c03969daac1d7048aa2af2b7dadcee11d4747",
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 60.588877,
+        "rmse": 76.475006,
+        "bias": 25.113673
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.631612,
+        "rmse": 0.727597,
+        "bias": 0.631295
+      }
+    },
+    {
+      "model": "drift",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 95.740947,
+        "rmse": 123.654228,
+        "bias": 25.947851
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.238761,
+        "rmse": 0.289968,
+        "bias": 0.161863
+      }
+    },
+    {
+      "model": "google/timesfm-2.5-200m-pytorch",
+      "revision": "1d952420fba87f3c6dee4f240de0f1a0fbc790e3",
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 69.848736,
+        "rmse": 89.272324,
+        "bias": 32.999353
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.574983,
+        "rmse": 0.64452,
+        "bias": 0.574252
+      }
+    },
+    {
+      "model": "persistence",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 92.871503,
+        "rmse": 120.667086,
+        "bias": 28.754654
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.379645,
+        "rmse": 0.436318,
+        "bias": 0.366703
+      }
+    },
+    {
+      "model": "ridge_ar4",
+      "revision": null,
+      "status": "passed_reported",
+      "precipitation": {
+        "n": 3648,
+        "mae": 79.151715,
+        "rmse": 104.249237,
+        "bias": 10.29226
+      },
+      "temperature": {
+        "n": 3648,
+        "mae": 0.873413,
+        "rmse": 0.969101,
+        "bias": 0.873409
+      }
+    }
+  ],
+  "limitations": [
+    "Raw prediction file and manifest not retrieved",
+    "Spatial and temporal dependence precludes treating 43776 predictions as independent observations",
+    "National-average forecasts and equally pooled grid-cell errors are different estimands; aggregation and batch context may both influence rank changes",
+    "Chronos batched calls may allow cross-series information depending on model implementation; separate test required",
+    "No independent proxy validation or actual GPU usage profiling",
+    "No statistical superiority, scientific novelty or prehistoric occupation inference established"
+  ]
+}
