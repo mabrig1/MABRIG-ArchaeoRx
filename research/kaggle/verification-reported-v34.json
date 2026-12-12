@@ -1,0 +1,152 @@
+{
+  "version": "3.4",
+  "recorded": "2026-12-12",
+  "source": "User-supplied Kaggle console output of V3.4 verification engine; raw files and saved version not independently accessed by assistant",
+  "verification_code_commit": "bf3b71c01a29a80a55e51c704f57d101e1db8e43",
+  "reported_verification": {
+    "prediction_records": 43776,
+    "models": 6,
+    "grid_cells": 304,
+    "reported_recomputed_aggregates": true
+  },
+  "models": [
+    {
+      "model": "amazon/chronos-3-mini",
+      "grid_wins": {
+        "precipitation": 41,
+        "temperature": 0
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 42.602575,
+          "bias": 31.262417,
+          "rmse": 55.679697
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.480449,
+          "bias": 0.480449,
+          "rmse": 0.544758
+        }
+      }
+    },
+    {
+      "model": "amazon/chronos-3-small",
+      "grid_wins": {
+        "precipitation": 124,
+        "temperature": 0
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 35.479132,
+          "bias": 25.135753,
+          "rmse": 45.192191
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.630533,
+          "bias": 0.630533,
+          "rmse": 0.691755
+        }
+      }
+    },
+    {
+      "model": "drift",
+      "grid_wins": {
+        "precipitation": 9,
+        "temperature": 304
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 83.506897,
+          "bias": 26.01346,
+          "rmse": 108.152279
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.207214,
+          "bias": 0.161999,
+          "rmse": 0.260445
+        }
+      }
+    },
+    {
+      "model": "google/timesfm-2.5-200m-pytorch",
+      "grid_wins": {
+        "precipitation": 84,
+        "temperature": 0
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 38.609364,
+          "bias": 33.0215,
+          "rmse": 45.461558
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.573848,
+          "bias": 0.573848,
+          "rmse": 0.621246
+        }
+      }
+    },
+    {
+      "model": "persistence",
+      "grid_wins": {
+        "precipitation": 28,
+        "temperature": 0
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 79.560689,
+          "bias": 28.83547,
+          "rmse": 105.446871
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.366726,
+          "bias": 0.366726,
+          "rmse": 0.41853
+        }
+      }
+    },
+    {
+      "model": "ridge_ar4",
+      "grid_wins": {
+        "precipitation": 18,
+        "temperature": 0
+      },
+      "aggregated_grid_forecasts": {
+        "precipitation": {
+          "n": 12,
+          "mae": 38.260265,
+          "bias": 10.253643,
+          "rmse": 49.062221
+        },
+        "temperature": {
+          "n": 12,
+          "mae": 0.87199,
+          "bias": 0.87199,
+          "rmse": 0.924159
+        }
+      }
+    }
+  ],
+  "derived": {
+    "foundation_precipitation_wins": 249,
+    "foundation_precipitation_win_share": 0.819078947368421,
+    "chronos_small_aggregate_mae_reduction_vs_direct_ridge": 0.11349223615835302
+  },
+  "limitations": [
+    "Raw prediction files, verification.json and figure files not retrieved; persistent storage unconfirmed",
+    "Only 12 holdout dates per cell and variable; correlated errors; no significance claim",
+    "Leave-one-out sensitivity output not supplied",
+    "Aggregation comparison does not isolate batching, cross-series context or other model differences",
+    "Modeled climate evaluation, not independent proxy validation or archaeological occupation evidence"
+  ]
+}
